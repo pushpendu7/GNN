@@ -1,0 +1,62 @@
+[
+  {
+    "id": "TEST_D1",
+    "customer_name": "Customer_1",
+    "address": "Address_1, Kolkata",
+    "lat": 22.55767157275396,
+    "lon": 88.36405041279215,
+    "priority": "high",
+    "package_size": "small",
+    "fragile": false
+  },
+  {
+    "id": "TEST_D2",
+    "customer_name": "Customer_2",
+    "address": "Address_2, Kolkata",
+    "lat": 22.551336656611607,
+    "lon": 88.36305200221426,
+    "priority": "medium",
+    "package_size": "large",
+    "fragile": false
+  },
+  {
+    "id": "TEST_D3",
+    "customer_name": "Customer_3",
+    "address": "Address_3, Kolkata",
+    "lat": 22.55081416753548,
+    "lon": 88.37776128571333,
+    "priority": "medium",
+    "package_size": "small",
+    "fragile": true
+  },
+  {
+    "id": "TEST_D4",
+    "customer_name": "Customer_4",
+    "address": "Address_4, Kolkata",
+    "lat": 22.56970461118,
+    "lon": 88.34009013642257,
+    "priority": "low",
+    "package_size": "large",
+    "fragile": true
+  },
+  {
+    "id": "TEST_D5",
+    "customer_name": "Customer_5",
+    "address": "Address_5, Kolkata",
+    "lat": 22.51668855706306,
+    "lon": 88.38349318376027,
+    "priority": "medium",
+    "package_size": "small",
+    "fragile": false
+  },
+  {
+    "id": "TEST_D6",
+    "customer_name": "Customer_6",
+    "address": "Address_6, Kolkata",
+    "lat": 22.512702513288442,
+    "lon": 88.35550524406274,
+    "priority": "high",
+    "package_size": "medium",
+    "fragile": true
+  }
+]
